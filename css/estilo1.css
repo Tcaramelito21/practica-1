@@ -1,0 +1,17 @@
+h1{
+    border-botom: 2px solid #00f;
+}
+h2{
+    border: 2px solid #aaa
+}
+
+#datos{
+border-top: 4px dotted rgb(0, 255, 55);
+border-bottom: 4px dotted #00f;
+background-color: purple;
+
+}
+
+#contenido{
+    border:2px dashed #00f
+}
